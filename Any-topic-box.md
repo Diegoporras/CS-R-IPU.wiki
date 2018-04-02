@@ -1,0 +1,1 @@
+We can create specific pages by topic or group
